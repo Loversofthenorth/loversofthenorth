@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&amp;family=Jost:wght@300;400;500&amp;family=Estonia&amp;family=IBM+Plex+Mono:wght@400&amp;display=swap" rel="stylesheet">
 <style>
-.grain{background-image:url(assets/grain-fine.png);background-size:200px 200px}
+
 body{margin:0;background:#1A1918}
 a{color:#B8894A;text-decoration:none}a:hover{color:#D2AA70}
 @keyframes far{from{transform:scale(1.45)}to{transform:scale(1)}}
@@ -30,6 +30,8 @@ h1,h2,h3,.t{font-family:'Estonia',cursive!important;font-weight:400!important;fo
 summary::-webkit-details-marker{display:none}
 @media (max-width: 900px){.hdr nav{display:none!important}.hdr img{height:56px!important}}
 @media (max-width: 900px){.hdr nav{display:none!important}.hdr img{height:56px!important}}.btn{transition:opacity .4s ease, background-color .4s ease}.btn:hover{opacity:.65}
+.grain{}
+.paper{position:absolute;inset:0;z-index:40;pointer-events:none;background-image:url(assets/paper.png);background-size:640px 640px;mix-blend-mode:soft-light;opacity:.95}
 .hdr{transition:background-color .6s ease,padding .6s ease,backdrop-filter .6s ease}
 .hdr img{transition:height .6s ease}
 .hdr.scrolled{background-color:rgba(26,25,24,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:12px!important;padding-bottom:12px!important}
@@ -43,7 +45,7 @@ summary::-webkit-details-marker{display:none}
 </style>
 </head>
 <body>
-<div class="grain" style="background-color: #1A1918; color: #FAFAF8; font-family: 'Jost', sans-serif; font-weight: 300; min-height: 100vh; overflow-x: clip">
+<div class="grain" style="background-color: #1A1918; color: #FAFAF8; font-family: 'Jost', sans-serif; font-weight: 300; min-height: 100vh; overflow-x: clip; position: relative">
 
 <header class="hdr" style="position: fixed; top: 0; left: 0; right: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 30px clamp(20px, 4vw, 56px)">
 <a href="#top" aria-label="Lovers of the North, home" style="flex: 0 0 auto; animation: drop 1s 2.6s both"><img src="assets/logo-gold.webp" alt="Lovers of the North" style="display: block; height: 76px; width: auto"></a>
@@ -418,6 +420,7 @@ summary::-webkit-details-marker{display:none}
 </div>
 </div>
 </footer>
+<div aria-hidden="true" class="paper"></div>
 </div>
 <script>
 (function(){
